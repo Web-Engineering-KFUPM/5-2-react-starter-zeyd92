@@ -10,7 +10,17 @@ function App() {
 
       <main className="dashboard-main">
         <div className="cards-container">
-          {/* TODO: Import and render StudentCard components here */}
+          {/* TODO: Import and render StudentCard components here */
+          function App() {
+    return (
+      <div>
+        <h1>Student Info</h1>
+        <StudentCard name="Zayad Alghamdi" id="202269960" dept="CS" />
+        <StudentCard name="Mohammed Alharbi" id="" dept="" />
+      </div>
+    );
+  }
+}
         </div>
       </main>
     </div>
