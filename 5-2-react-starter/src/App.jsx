@@ -1,4 +1,5 @@
 import './App.css'
+import StudentCard from './components/StudentCard'
 
 function App() {
   return (
@@ -11,15 +12,11 @@ function App() {
       <main className="dashboard-main">
         <div className="cards-container">
           {/* TODO: Import and render StudentCard components here */
-          function App() {
-    return (
       <div>
         <h1>Student Info</h1>
         <StudentCard name="Zayad Alghamdi" id="202269960" dept="CS" />
-        <StudentCard name="Mohammed Alharbi" id="" dept="" />
+        <StudentCard name="Mohammed Alharbi" id="2024685977" dept="SWE" />
       </div>
-    );
-  }
 }
         </div>
       </main>
